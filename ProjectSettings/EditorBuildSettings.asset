@@ -6,6 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/game 1304/scenes/BasicMetricsTest.unity
-    guid: a9cc1029c1f67584b85319132dd61907
+    path: Assets/FRamos_Assets/Scenes/Casino_Greybox.unity
+    guid: 1cdadd226d1a58944a57396bc0ec4121
   m_configObjects: {}
