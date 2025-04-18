@@ -9218,6 +9218,126 @@ Transform:
   m_Children: []
   m_Father: {fileID: 226431626}
   m_LocalEulerAnglesHint: {x: 0, y: 150, z: 0}
+--- !u!1 &485370164
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 485370166}
+  - component: {fileID: 485370165}
+  m_Layer: 0
+  m_Name: ObjectivesManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &485370165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 485370164}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69f07b101cbbc61469ae471097980a1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  objectiveTitle: Objectives
+  taskEntries:
+  - taskText: Complete Roulette Area
+    markerLocation: {fileID: 0}
+    initialState: 1
+    isOptional: 0
+    taskType: 1
+    count: 1
+    currentCount: 0
+    autoCompleteOnCountReached: 0
+    counterChangeEvents:
+    - eventName: RouletteComplete
+      counterOperation: 0
+      value: 1
+    taskStateEvents: []
+    taskMarkerChangeEvents: []
+    eventsToSendOnComplete: []
+    eventsToSendOnFail: []
+  - taskText: Complete Slots
+    markerLocation: {fileID: 0}
+    initialState: 1
+    isOptional: 0
+    taskType: 1
+    count: 1
+    currentCount: 0
+    autoCompleteOnCountReached: 0
+    counterChangeEvents:
+    - eventName: SlotsComplete
+      counterOperation: 0
+      value: 1
+    taskStateEvents: []
+    taskMarkerChangeEvents: []
+    eventsToSendOnComplete: []
+    eventsToSendOnFail: []
+  - taskText: 
+    markerLocation: {fileID: 0}
+    initialState: 0
+    isOptional: 0
+    taskType: 0
+    count: 0
+    currentCount: 0
+    autoCompleteOnCountReached: 0
+    counterChangeEvents: []
+    taskStateEvents: []
+    taskMarkerChangeEvents: []
+    eventsToSendOnComplete: []
+    eventsToSendOnFail: []
+  - taskText: 
+    markerLocation: {fileID: 0}
+    initialState: 0
+    isOptional: 0
+    taskType: 0
+    count: 0
+    currentCount: 0
+    autoCompleteOnCountReached: 0
+    counterChangeEvents: []
+    taskStateEvents: []
+    taskMarkerChangeEvents: []
+    eventsToSendOnComplete: []
+    eventsToSendOnFail: []
+  - taskText: 
+    markerLocation: {fileID: 0}
+    initialState: 0
+    isOptional: 0
+    taskType: 0
+    count: 0
+    currentCount: 0
+    autoCompleteOnCountReached: 0
+    counterChangeEvents: []
+    taskStateEvents: []
+    taskMarkerChangeEvents: []
+    eventsToSendOnComplete: []
+    eventsToSendOnFail: []
+  ObjectiveClues: []
+  initialDescription: 
+  descriptionChangeEvents: []
+--- !u!4 &485370166
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 485370164}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &486220793
 GameObject:
   m_ObjectHideFlags: 0
@@ -44762,7 +44882,7 @@ PrefabInstance:
     - target: {fileID: 2752909461354079585, guid: 8024fcd992600234e9511b97db830c64,
         type: 3}
       propertyPath: m_Name
-      value: Area_Base
+      value: Area_Roulette
       objectReference: {fileID: 0}
     - target: {fileID: 3242184801409839942, guid: 8024fcd992600234e9511b97db830c64,
         type: 3}
@@ -45149,6 +45269,7 @@ SceneRoots:
   - {fileID: 3003883675928670971}
   - {fileID: 2435961310603058611}
   - {fileID: 1114042191}
+  - {fileID: 485370166}
   - {fileID: 3164642265027697650}
   - {fileID: 1968651454}
   - {fileID: 420665977}
