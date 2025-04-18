@@ -6,6 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/FRamos_Assets/Scenes/FRamos_Intro.unity
+    guid: 8a8e223c14aee4b4bb2451100a0b3fec
+  - enabled: 1
     path: Assets/FRamos_Assets/Scenes/Casino_Greybox.unity
     guid: 1cdadd226d1a58944a57396bc0ec4121
+  - enabled: 1
+    path: Assets/FRamos_Assets/Scenes/FRamos_GameOver.unity
+    guid: 82bae0966f575864e85b5e8443e772cb
   m_configObjects: {}
