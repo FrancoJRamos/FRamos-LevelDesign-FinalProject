@@ -29,8 +29,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2752909461354079585}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.2588191, z: 0, w: 0.9659258}
-  m_LocalPosition: {x: 33, y: 0, z: -7}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -41,7 +41,7 @@ Transform:
   - {fileID: 6192037953389949162}
   - {fileID: 5030653854979761860}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 30, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &7219466182998633140
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -254,7 +254,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 2316
+  m_VersionIndex: 2322
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -369,7 +369,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6389933577866861126}
   m_Layer: 0
-  m_Name: Base_Transform_Player
+  m_Name: Area_Transform_Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -558,7 +558,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2092338326154670334}
   m_Layer: 0
-  m_Name: Base_Transform_TinyPlayer
+  m_Name: Area_Transform_TinyPlayer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -863,6 +863,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1353879527761394295}
     m_Modifications:
+    - target: {fileID: 844161383867852936, guid: 532da1a8c96f1224a9dcf629e580f368,
+        type: 3}
+      propertyPath: accumulationThreshold
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 844161383867852936, guid: 532da1a8c96f1224a9dcf629e580f368,
+        type: 3}
+      propertyPath: eventsToListenFor.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 844161383867852936, guid: 532da1a8c96f1224a9dcf629e580f368,
+        type: 3}
+      propertyPath: eventsToListenFor.Array.data[2]
+      value: RouletteComplete
+      objectReference: {fileID: 0}
+    - target: {fileID: 844161383867852936, guid: 532da1a8c96f1224a9dcf629e580f368,
+        type: 3}
+      propertyPath: eventsToSend.Array.data[0].eventName
+      value: TeleportGranted_[Roulette2HUB]
+      objectReference: {fileID: 0}
     - target: {fileID: 1273010335263060753, guid: 532da1a8c96f1224a9dcf629e580f368,
         type: 3}
       propertyPath: m_IsActive
@@ -926,7 +946,12 @@ PrefabInstance:
     - target: {fileID: 3511401931323757923, guid: 532da1a8c96f1224a9dcf629e580f368,
         type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4492345784614326556, guid: 532da1a8c96f1224a9dcf629e580f368,
+        type: 3}
+      propertyPath: eventsToListenFor.Array.data[0]
+      value: TeleportGranted_[Roulette2HUB]
       objectReference: {fileID: 0}
     - target: {fileID: 4697183618084845634, guid: 532da1a8c96f1224a9dcf629e580f368,
         type: 3}
@@ -938,10 +963,30 @@ PrefabInstance:
       propertyPath: m_Name
       value: TP_BackTo[HUB]
       objectReference: {fileID: 0}
+    - target: {fileID: 5147323366712397081, guid: 532da1a8c96f1224a9dcf629e580f368,
+        type: 3}
+      propertyPath: EventsToSendOnEnter.Array.data[0].scope
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5919005565639440575, guid: 532da1a8c96f1224a9dcf629e580f368,
+        type: 3}
+      propertyPath: textToDisplay
+      value: Teleport to [HUB]
+      objectReference: {fileID: 0}
+    - target: {fileID: 5919005565639440575, guid: 532da1a8c96f1224a9dcf629e580f368,
+        type: 3}
+      propertyPath: eventsToListenFor.Array.data[0]
+      value: TeleportGranted_[Roulette2HUB]
+      objectReference: {fileID: 0}
     - target: {fileID: 6868105153814225178, guid: 532da1a8c96f1224a9dcf629e580f368,
         type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8254055054542835785, guid: 532da1a8c96f1224a9dcf629e580f368,
+        type: 3}
+      propertyPath: eventsToListenFor.Array.data[0]
+      value: TeleportGranted_[Roulette2HUB]
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

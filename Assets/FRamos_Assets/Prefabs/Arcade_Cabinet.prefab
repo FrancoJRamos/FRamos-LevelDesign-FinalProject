@@ -425,6 +425,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5791688864890822385}
   - component: {fileID: 5255308350143854456}
+  - component: {fileID: 7508128419598599655}
   m_Layer: 0
   m_Name: Arcade_Cabinet
   m_TagString: Untagged
@@ -505,8 +506,29 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.6302773, y: 2.2022212, z: 0.76513064}
-  m_Center: {x: -0.012961197, y: 0.60111016, z: -0.117434695}
+  m_Size: {x: 0.7767671, y: 1.3680499, z: 0.76513064}
+  m_Center: {x: 0.060283605, y: 0.18402417, z: -0.11743468}
+--- !u!65 &7508128419598599655
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1352445290400064973}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.445746, y: 0.80354625, z: 0.76563585}
+  m_Center: {x: -0.10568179, y: 1.274768, z: -0.11718202}
 --- !u!1 &1620026354563934972
 GameObject:
   m_ObjectHideFlags: 0

@@ -495,7 +495,7 @@ PrefabInstance:
     - target: {fileID: 114970172178727036, guid: fbdf7bfd7c8b6de41a9f89e195793d80,
         type: 3}
       propertyPath: EventsToSendOnEnter.Array.data[0].scope
-      value: 0
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 114970172178727036, guid: fbdf7bfd7c8b6de41a9f89e195793d80,
         type: 3}
