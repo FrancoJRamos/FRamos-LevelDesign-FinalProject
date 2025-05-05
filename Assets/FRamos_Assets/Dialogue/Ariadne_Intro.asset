@@ -556,15 +556,19 @@ MonoBehaviour:
   _lineText: 'Well to do that your gonna need some help.
 
     Here''s a hacking bug
-    to break into some of the machines,
+    to break into some of the machines and ''fix'' your <color=yellow>Luck</color>,
 
-    Your gonna need it if you plan on making
-    back the money you lost.'
+    Your
+    gonna need it if you plan on making back the money you lost.'
   eventsToSend:
   - eventName: TeleportBug2Point
     scope: 3
   tokensToSet:
   - tokenName: HasSaidIntro
+    value: 1
+  - tokenName: HumanSwitch
+    value: 1
+  - tokenName: BugSwitch
     value: 1
   audioLine: {fileID: 0}
 --- !u!114 &-2404414597757262402
@@ -1634,7 +1638,11 @@ MonoBehaviour:
     m_StretchHeight: 0
   _children: []
   _parent: {fileID: 1487942439535499875}
-  _lineText: Go Get 'em Tiger
+  _lineText: 'To unlock the Casino doors behind me, try using the bug to get into
+    a hard to reach area and deactivate the security system.
+
+
+    Go Get ''em Tiger'
   eventsToSend: []
   tokensToSet: []
   audioLine: {fileID: 0}

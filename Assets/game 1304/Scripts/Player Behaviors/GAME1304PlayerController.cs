@@ -1244,6 +1244,7 @@ public class GAME1304PlayerController : MonoBehaviour
     public void possessMe()
     {
         isPossessed = true;
+        GameManager.player = gameObject;
         //Camera.SetupCurrent(PlayerCamera);
         //Camera.current = PlayerCamera;
 
@@ -1254,6 +1255,7 @@ public class GAME1304PlayerController : MonoBehaviour
         
         gameObject.layer = LayerMask.NameToLayer("Entity");
         PlayerCamera.enabled = true;
+        PlayerCamera.GetComponent<AudioListener>().enabled = true;
     }
 
     public void disPossessMe()
@@ -1263,6 +1265,7 @@ public class GAME1304PlayerController : MonoBehaviour
         isPossessed = false;
         gameObject.layer = LayerMask.NameToLayer("Default");
         //PlayerCamera.tag = "MainCamera";
+        PlayerCamera.GetComponent<AudioListener>().enabled = false;
     }
 
 
