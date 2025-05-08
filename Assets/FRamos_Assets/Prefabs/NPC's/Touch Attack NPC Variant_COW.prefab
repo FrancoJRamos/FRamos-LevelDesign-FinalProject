@@ -114,9 +114,54 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2030756268337592581, guid: 19b27c3f29030bd46bc542fcb186f010,
         type: 3}
+      propertyPath: randomBarksOnDeath.Array.data[0]
+      value: 
+      objectReference: {fileID: 8300000, guid: 8f489e01e8347ac48aabd594b421fc22, type: 3}
+    - target: {fileID: 2030756268337592581, guid: 19b27c3f29030bd46bc542fcb186f010,
+        type: 3}
+      propertyPath: randomAmbientBarksPatrolling.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2030756268337592581, guid: 19b27c3f29030bd46bc542fcb186f010,
+        type: 3}
+      propertyPath: randomBarksFriendlyGreeting.Array.data[0]
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 2030756268337592581, guid: 19b27c3f29030bd46bc542fcb186f010,
+        type: 3}
+      propertyPath: randomAmbientBarksPatrolling.Array.data[0]
+      value: 
+      objectReference: {fileID: 8300000, guid: b8010508e7e5ece4e9133abf42816ec0, type: 3}
+    - target: {fileID: 2030756268337592581, guid: 19b27c3f29030bd46bc542fcb186f010,
+        type: 3}
+      propertyPath: randomAmbientBarksPatrolling.Array.data[1]
+      value: 
+      objectReference: {fileID: 8300000, guid: 82cd2e9a0c33a6941963ce6fff6669bd, type: 3}
+    - target: {fileID: 2030756268337592581, guid: 19b27c3f29030bd46bc542fcb186f010,
+        type: 3}
       propertyPath: eventsToSendOnDeath.Array.data[0].eventName
       value: CowDefeated
       objectReference: {fileID: 0}
+    - target: {fileID: 2030756268337592581, guid: 19b27c3f29030bd46bc542fcb186f010,
+        type: 3}
+      propertyPath: randomBarksOnBustedFromSuspicious.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2030756268337592581, guid: 19b27c3f29030bd46bc542fcb186f010,
+        type: 3}
+      propertyPath: randomBarksOnSuspiciousFromUnaware.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2030756268337592581, guid: 19b27c3f29030bd46bc542fcb186f010,
+        type: 3}
+      propertyPath: randomBarksOnUnawareFromSuspicious.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2030756268337592581, guid: 19b27c3f29030bd46bc542fcb186f010,
+        type: 3}
+      propertyPath: randomBarksOnBustedFromSuspicious.Array.data[0]
+      value: 
+      objectReference: {fileID: 8300000, guid: 182247da09277824594cb4721f3e0602, type: 3}
     - target: {fileID: 2140332883971414979, guid: 19b27c3f29030bd46bc542fcb186f010,
         type: 3}
       propertyPath: m_Name
