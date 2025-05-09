@@ -112,6 +112,41 @@ PrefabInstance:
       propertyPath: attitudeTowardsPlayer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 2905768400979305064, guid: 38a4b29e84eb1c74b8bfdffe9e1cd575,
+        type: 3}
+      propertyPath: randomBarksOnDeath.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2905768400979305064, guid: 38a4b29e84eb1c74b8bfdffe9e1cd575,
+        type: 3}
+      propertyPath: randomBarksFriendlyGreeting.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2905768400979305064, guid: 38a4b29e84eb1c74b8bfdffe9e1cd575,
+        type: 3}
+      propertyPath: randomBarksOnBustedFromSuspicious.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2905768400979305064, guid: 38a4b29e84eb1c74b8bfdffe9e1cd575,
+        type: 3}
+      propertyPath: randomBarksOnSuspiciousFromBusted.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2905768400979305064, guid: 38a4b29e84eb1c74b8bfdffe9e1cd575,
+        type: 3}
+      propertyPath: randomBarksOnSuspiciousFromUnaware.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2905768400979305064, guid: 38a4b29e84eb1c74b8bfdffe9e1cd575,
+        type: 3}
+      propertyPath: randomBarksOnUnawareFromSuspicious.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2949602645054963408, guid: 38a4b29e84eb1c74b8bfdffe9e1cd575,
+        type: 3}
+      propertyPath: MaxDistance
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 3009691423997764754, guid: 38a4b29e84eb1c74b8bfdffe9e1cd575,
         type: 3}
       propertyPath: m_LocalPosition.x

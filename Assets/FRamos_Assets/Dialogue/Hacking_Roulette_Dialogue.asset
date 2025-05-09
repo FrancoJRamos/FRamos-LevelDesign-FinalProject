@@ -88,7 +88,7 @@ MonoBehaviour:
     m_StretchHeight: 0
   _children: []
   _parent: {fileID: -4950322378680797525}
-  _lineText: Play Slots?
+  _lineText: Play Roulette?
   eventsToSend: []
   tokensToSet: []
   audioLine: {fileID: 0}
@@ -203,8 +203,8 @@ MonoBehaviour:
   _entryAddress: ec858a01-8759-4e63-bd9f-4fcacda7f742
   _GUIRect:
     serializedVersion: 2
-    x: 724
-    y: 190
+    x: 655
+    y: 154
     width: 150
     height: 150
   nodeStyle:
@@ -277,7 +277,7 @@ MonoBehaviour:
   _children:
   - 17eab586-2581-4250-98ab-2953b0f24bfe
   _parent: {fileID: -2687057794251317941}
-  _tokenName: SlotsHacked
+  _tokenName: RouletteHacked
   _comparison: 1
   _valueToCompare: 1
 --- !u!114 &-3411976523700749246
@@ -369,7 +369,7 @@ MonoBehaviour:
   _children:
   - 3b9cdf75-beba-45ef-821b-8a8da297f7f2
   _parent: {fileID: -2687057794251317941}
-  _tokenName: SlotsHacked
+  _tokenName: RouletteHacked
   _comparison: 4
   _valueToCompare: 1
 --- !u!114 &-3191884112490818674
@@ -836,7 +836,7 @@ MonoBehaviour:
   _children:
   - 0b1c62c1-b3af-4b7d-9fe8-5f4496c58e6f
   _parent: {fileID: 6545406356350825675}
-  _tokenName: SlotsHacked
+  _tokenName: RouletteHacked
   _comparison: 4
   _valueToCompare: 1
 --- !u!114 &-161945267602323444
@@ -941,7 +941,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ef4b3a975465e574c9fcce168d25e9d1, type: 3}
-  m_Name: Slots_Dialogue
+  m_Name: Hacking_Roulette_Dialogue
   m_EditorClassIdentifier: 
   canExit: 0
   dialogueTitle: 
@@ -970,8 +970,7 @@ MonoBehaviour:
   - {fileID: -3411976523700749246}
   - {fileID: 3996275303642017906}
   _hostObject: {fileID: 0}
-  _speakingCharacters:
-  - {fileID: 0}
+  _speakingCharacters: []
 --- !u!114 &647955413985470308
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1066,10 +1065,10 @@ MonoBehaviour:
 
     Congrats.'
   eventsToSend:
-  - eventName: SlotsComplete
+  - eventName: RouletteComplete
     scope: 0
   tokensToSet:
-  - tokenName: SlotsHacked
+  - tokenName: RouletteHacked
     value: 2
   audioLine: {fileID: 0}
 --- !u!114 &1998024532654533591
@@ -1087,8 +1086,8 @@ MonoBehaviour:
   _entryAddress: 2f829c8d-9eaa-4e9e-b9f4-0d9f0b049144
   _GUIRect:
     serializedVersion: 2
-    x: 922
-    y: 716
+    x: 924
+    y: 717
     width: 150
     height: 150
   nodeStyle:
@@ -1161,7 +1160,7 @@ MonoBehaviour:
   _children:
   - 9fba731d-61c6-4050-a3a3-eaccab977d81
   _parent: {fileID: 6545406356350825675}
-  _tokenName: SlotsHacked
+  _tokenName: RouletteHacked
   _comparison: 2
   _valueToCompare: 1
 --- !u!114 &3996275303642017906
@@ -1274,8 +1273,8 @@ MonoBehaviour:
   _entryAddress: e5c44ec0-60ee-4018-b4ce-3ea174d21e5d
   _GUIRect:
     serializedVersion: 2
-    x: 926
-    y: 525
+    x: 924
+    y: 544
     width: 150
     height: 150
   nodeStyle:
@@ -1348,7 +1347,7 @@ MonoBehaviour:
   _children:
   - dd37dfc2-ac78-4afb-a2d9-172c8296bb9e
   _parent: {fileID: 6545406356350825675}
-  _tokenName: SlotsHacked
+  _tokenName: RouletteHacked
   _comparison: 1
   _valueToCompare: 0
 --- !u!114 &6087833020970377980

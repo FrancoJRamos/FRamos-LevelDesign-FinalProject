@@ -68,6 +68,11 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3053031402496245106, guid: a65f154f461f5d34fbdc8b5e218374eb,
+        type: 3}
+      propertyPath: m_CullingMask.m_Bits
+      value: 2871
+      objectReference: {fileID: 0}
     - target: {fileID: 3138152380899937896, guid: a65f154f461f5d34fbdc8b5e218374eb,
         type: 3}
       propertyPath: eventToPossessThis
