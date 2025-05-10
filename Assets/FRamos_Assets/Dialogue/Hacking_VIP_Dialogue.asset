@@ -284,14 +284,17 @@ MonoBehaviour:
     gang.
 
 
-    If you''re trying to leave then be careful, it''s dangerous outside.
+    If you''re trying to leave then be careful. I hear they aren''t going
+    to make it easy on you, even after paying them back.
 
-    Behind
-    me is my secret room, You should take what''s in there.'
+    Behind me is my secret
+    room, You should take what''s in there.'
   eventsToSend:
   - eventName: MugsOpenDoors
     scope: 0
-  tokensToSet: []
+  tokensToSet:
+  - tokenName: score
+    value: 0
   audioLine: {fileID: 0}
 --- !u!114 &11400000
 MonoBehaviour:

@@ -559,7 +559,11 @@ MonoBehaviour:
     to break into some of the machines and ''fix'' your <color=yellow>Luck</color>,
 
     Your
-    gonna need it if you plan on making back the money you lost.'
+    gonna need it if you plan on making back the money you lost.
+
+
+    If you lose
+    it, come and find me.'
   eventsToSend:
   - eventName: TeleportBug2Point
     scope: 3
@@ -1643,7 +1647,9 @@ MonoBehaviour:
 
 
     Go Get ''em Tiger'
-  eventsToSend: []
+  eventsToSend:
+  - eventName: AridaneTalkedTo
+    scope: 0
   tokensToSet: []
   audioLine: {fileID: 0}
 --- !u!114 &8293595872064973276
