@@ -48,14 +48,20 @@ public class InventoryTabManager : UtilityTabBehavior
         //TODO: update the cursor position and what the cursor is pointing to
         //we could end up here after the player removes something from their inventory and things get shuffled down
         //ultimately there should be allowance for "gaps" in the inventory when something is dropped, and then items can be added into those gaps when picked up
-
-        if (inventory == null)
+        if (GameManager.player != null)
+        {
+            if (GameManager.player.TryGetComponent<ObjectInteractionBehavior>(out playerOIB))
+            {
+                inventory = playerOIB.inventory;
+            }
+        }
+        /*if (inventory == null)
         {                        
             if (GameManager.player.TryGetComponent<ObjectInteractionBehavior>(out playerOIB))
             {
                 inventory = playerOIB.inventory;
             }            
-        }
+        }*/
         if (inventory == null)
         {
             cursorImage.enabled = false;

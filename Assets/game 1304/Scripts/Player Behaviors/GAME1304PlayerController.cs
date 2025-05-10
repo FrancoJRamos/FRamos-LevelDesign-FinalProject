@@ -293,7 +293,7 @@ public class GAME1304PlayerController : MonoBehaviour
     private void SetFallApex(float newValue)
     {
           fallApex = newValue;
-        Debug.Log("new apex: :" + fallApex);
+        //Debug.Log("new apex: :" + fallApex);
     }
     public locomotionType getCurrentLocomotionMode()
     {
@@ -312,7 +312,7 @@ public class GAME1304PlayerController : MonoBehaviour
         /*playerHeight = GetComponent<CapsuleCollider>().height;
         _playerRadius = GetComponent<CapsuleCollider>().radius;*/
 
-        GameManager.registerPlayer(this.gameObject);
+        //GameManager.registerPlayer(this.gameObject);
         EventRegistry.Init();
 
         Vector3 rot = transform.localRotation.eulerAngles;
@@ -1244,7 +1244,9 @@ public class GAME1304PlayerController : MonoBehaviour
     public void possessMe()
     {
         isPossessed = true;
+        GameManager.registerPlayer(this.gameObject);
         GameManager.player = gameObject;
+        NPCManager.updatePlayerRef();
         //Camera.SetupCurrent(PlayerCamera);
         //Camera.current = PlayerCamera;
 
@@ -1503,7 +1505,7 @@ public class GAME1304PlayerController : MonoBehaviour
             if (groundedCast.collider != null)
             { //TODO: check grounded here to make sure the player hit their feet
                 float fallDistance = (fallApex - transform.position.y);
-                Debug.Log("Fall distance: " + fallDistance);
+                //Debug.Log("Fall distance: " + fallDistance);
                 if ((fallDistance >= (killHeight)) && (debugmode == DebugMode.none))
                 {
                     //TODO: replace this with a more robust damage model based on height
@@ -1541,7 +1543,7 @@ public class GAME1304PlayerController : MonoBehaviour
             if (groundedCast.collider != null)
             { //TODO: check grounded here to make sure the player hit their feet
                 float fallDistance = (fallApex - transform.position.y);
-                Debug.Log("Fall distance: " + fallDistance);
+                //Debug.Log("Fall distance: " + fallDistance);
                 if ((fallDistance >= (killHeight)) && (debugmode == DebugMode.none))
                 {
                     //TODO: replace this with a more robust damage model based on height
@@ -1599,13 +1601,13 @@ public class GAME1304PlayerController : MonoBehaviour
 
         if ((hitinfo.collider == null) || (hitinfo.collider.isTrigger))
         {
-            Debug.Log("Player left collision");
+            //Debug.Log("Player left collision");
             if ((transform.position.y > lastYValue)||(isGrounded))
             {
                 SetFallApex(transform.position.y);
-                Debug.Log("Y position: " + transform.position.y);
-                Debug.Log("Last Y position: " + lastYValue);
-                Debug.Log("New fall apex: "+fallApex);
+                //Debug.Log("Y position: " + transform.position.y);
+                //Debug.Log("Last Y position: " + lastYValue);
+                //Debug.Log("New fall apex: "+fallApex);
             }
             else
             {
@@ -1814,12 +1816,12 @@ public class GAME1304PlayerController : MonoBehaviour
         Physics.Raycast(_playerCamera.transform.position, _playerCamera.transform.forward, out camHit, 10000f, ~0, QueryTriggerInteraction.Ignore);
         if (camHit.collider != null)
         {
-            Debug.Log("hit something: " + camHit.transform.gameObject.name);
+            //Debug.Log("hit something: " + camHit.transform.gameObject.name);
             return camHit.point;
         }
         else
         {
-            Debug.Log("hit nothing");
+            //Debug.Log("hit nothing");
             return _playerCamera.transform.position + _playerCamera.transform.forward * 10000;
         }
     }
